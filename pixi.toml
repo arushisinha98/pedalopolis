@@ -1,0 +1,10 @@
+[workspace]
+authors = ["esemsc-as4623 <179732226+esemsc-as4623@users.noreply.github.com>"]
+channels = ["conda-forge"]
+name = "pedalopolis"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
